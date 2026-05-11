@@ -1,0 +1,26 @@
+package bai2;
+
+public class Book {
+    private String title;
+    private String author;
+    private double price;
+
+    public Book(String title, String author, double price) {
+        this.title = title;
+        this.author = author;
+        this.price = price;
+    }
+
+    @Override
+    public String toString() {
+        return
+                "title='" + title + '\'' +
+                ", author='" + author + '\'' +
+                ", price=" + price;
+    }
+
+    public static void main(String[] args) {
+        Book book = new Book("title","authoe",1);
+        System.out.println(book.toString());
+    }
+}
